@@ -1,0 +1,1 @@
+{"schemaVersion":1,"id":"zaitlhclient","version":"1.0.0","name":"Zaitlh Reborn","description":"Zaitlh Reborn Client","authors":["Zaitlh"],"license":"MIT","environment":"client","entrypoints":{"client":["com.zaitlh.client.ZaitlhClient"]},"mixins":["zaitlhclient.mixins.json"],"depends":{"fabricloader":">=0.16.0","fabric-api":"*","minecraft":"~1.21.1","java":">=21"}}
